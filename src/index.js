@@ -1,42 +1,30 @@
-import "./styles.css";
+function capitalize(string){
+    const arr = [...string]
+    arr[0] = arr[0].toUpperCase()
+    
+    return arr.join('')
+}
 
-// import homeImage from './home.jpg'
-// import menuImage from './ktfo.jpeg'
-// import menuImage2 from './tbs.jpg'
+function reverseString(string){
 
-import { Hello1 , renderHome, imageHome} from "./home.js";
-import { Hello2 , renderMenu, image1,image2} from "./menu.js";
-import { Hello3 , renderAbout} from "./about.js";
+    const arr = [...string]
+    
+    return arr.reverse().join('')
+}
 
-console.log('my Restaurant')
+const calculator = {
+    add(num1,num2) {
+        return num1 + num2
+    },
+    substract(num1,num2){
+        return num1 - num2
+    },
+    mutiply(num1,num2){
+        return num1 * num2
+    },
+    divide(num1,num2){
+        return num1 / num2
+    }
+}
 
-console.log(Hello1)
-console.log(Hello2)
-console.log(Hello3)
-
-const home = document.getElementById('home')
-const menu = document.getElementById('menu')
-const about = document.getElementById('about')
-
-renderHome()
-home.addEventListener('click', () =>{
-    const indexContent = document.getElementById('content')
-    indexContent.innerHTML = '';
-    renderHome()
-
-})
-menu.addEventListener('click', ()=>{
-  
-    const indexContent = document.getElementById('content')
-    indexContent.innerHTML = '';
-    renderMenu()
-
-})
-about.addEventListener('click', ()=>{
-   
-    const indexContent = document.getElementById('content')
-    indexContent.innerHTML = '';
-    renderAbout()
-
-})
-
+export {capitalize, reverseString, calculator}
