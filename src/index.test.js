@@ -1,4 +1,4 @@
-import { capitalize , reverseString, calculator} from "./index.js";
+import { capitalize , reverseString, calculator, analyzer} from "./index.js";
 
 // testing a single word string
 it("capitalization faild", () =>{
@@ -41,4 +41,17 @@ it("calculator test case 2", () =>{
 
 it("calculator test case 2", () =>{
     expect(calculator.divide(4,2)).toBe(2)
+})
+// checking the min
+it("analyzer test case 1",() =>{
+    expect(analyzer([1,2,3,4,5]).min).toBe(1)
+})
+it("analyzer test case 2",() =>{
+    expect(analyzer([1,2,3,4,5]).average).toBe(3)
+})
+it("analyzer test case 3",() =>{
+    expect(analyzer([2,3,4,5,11]).max).toBe(11)
+})
+it("analyzer test case 4",() =>{
+    expect(analyzer([4,5,6,7,8]).length).toBe(5)
 })
